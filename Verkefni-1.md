@@ -2,5 +2,5 @@ Bjó til logo, nafnspjald og hýsingu fyrir Arduino
 
 ---
 [Tabbed Box maker](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/TabbedBoxMaker.md)
-![Logo](https://github.com/Emilb05/VESM1/blob/main/Logo%20Verkefni%201.svg)
+![Kassi](https://github.com/Emilb05/VESM1/blob/main/20210909_115850.jpg)
 ![Nafnspjald](https://github.com/Emilb05/VESM1/blob/main/Nafnspjald.svg)
