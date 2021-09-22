@@ -1,2 +1,5 @@
 ![verk 4](https://github.com/Emilb05/VESM1/blob/main/20210914_135405.jpg)
 Þetta virkaði (of stórt myndband til að sanna)
+
+
+![verk 4](https://github.com/Emilb05/VESM1/blob/main/20210922_180302.jpg)
