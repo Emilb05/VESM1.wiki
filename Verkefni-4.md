@@ -6,3 +6,4 @@
 ![verk 4](https://github.com/Emilb05/VESM1/blob/main/20210922_180310.jpg)
 ![verk 4](https://github.com/Emilb05/VESM1/blob/main/20210922_180315.jpg)
 ![verk 4](https://github.com/Emilb05/VESM1/blob/main/20210922_180322.jpg)
+![verk 4](https://github.com/Emilb05/VESM1/blob/main/20210922_180328.jpg)
