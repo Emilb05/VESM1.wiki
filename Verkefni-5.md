@@ -62,4 +62,4 @@ spurning 2 = 40
 
 # 5.11
 
-því meiri kraftur, því meiri hraði og ef álagið eigst þá eigst hraði líka
+því meiri kraftur, því meiri hraði og ef álagið eigst þá eigst hraði líka.
